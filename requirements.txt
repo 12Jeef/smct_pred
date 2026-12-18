@@ -1,0 +1,7 @@
+numpy
+matplotlib
+openpyxl
+pandas
+scipy
+torch
+chemprop
